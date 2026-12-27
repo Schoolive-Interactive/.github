@@ -27,6 +27,10 @@ Keep rendering, game logic, narrative data, and platform integration separate wh
 
 Document non-obvious design decisions, invariants, compatibility requirements, and maintenance constraints. Keep guidance concise, actionable, and specific to the repository. Link to authoritative sources for details that readers can reliably derive from code or configuration.
 
+## AI-assisted development
+
+Before asking an AI tool to make changes, read the project's README and applicable contribution guidelines. Ask the tool to review those documents and identify the conventions and checks that apply to the task. If it cannot access the documents, provide only the relevant excerpts you are authorized to share.
+
 ## Validation and delivery
 
 Understand and verify every change you submit, including AI-assisted work. Before submission, run the relevant checks, tests, and builds using the repository's existing workflow. Identify any checks you could not complete and explain the remaining limitations.
